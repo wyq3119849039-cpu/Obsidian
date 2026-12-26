@@ -1,0 +1,277 @@
+{
+  "main": {
+    "id": "674896aae754e74c",
+    "type": "split",
+    "children": [
+      {
+        "id": "064b0a745f2548b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "eb2728b857125893",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PWD/Works/Git.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Git"
+            }
+          },
+          {
+            "id": "26fcd758bca3e165",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PWD/Works/Knowladge.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Knowladge"
+            }
+          },
+          {
+            "id": "22d4da9a669318b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PWD/Works/工作交接.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "工作交接"
+            }
+          },
+          {
+            "id": "8e9196eb0ba1f9a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PWD/Works/备忘录.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "备忘录"
+            }
+          },
+          {
+            "id": "45b6d1cdbdb267b9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PWD/Works/问题日志.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "问题日志"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ad91ecea66a05396",
+    "type": "split",
+    "children": [
+      {
+        "id": "b8a3653ac17e5f31",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9a97a18cfe97c2cb",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0e6bf2ce782b6377",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "71d51d033379e288",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "df325dac7201f552",
+    "type": "split",
+    "children": [
+      {
+        "id": "de6852e6c855fd52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e01399760e28f31f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "fdfebcd53515eafc",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "2e8bec33711fb256",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4db0c2acdb4b8ecc",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8c7936b91717d503",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "eb2728b857125893",
+  "lastOpenFiles": [
+    "Share/IT/Gaems.md",
+    "Pasted image 20261205171744.png",
+    "Share/IT",
+    "Untitled",
+    "Pasted image 20261205171724.png",
+    "Master/IT/Tips/Linux.md",
+    "PWD/Works/Today.md",
+    "PWD/Works/问题日志.md",
+    "PWD/Works/备忘录.md",
+    "PWD/Works/Knowladge.md",
+    "Master/IT/Opreation/network&internet.md",
+    "PWD/Works/Git.md",
+    "PWD/Works/工作交接.md",
+    "Master/IT/Opreation/errorlog.md",
+    "Master/IT/Systematic/command-bak.md",
+    "Master/IT/Systematic/Network&Internet.md",
+    "Master/IT/Systematic/Linux.md",
+    "Master/Artist/BGM/Movie.md",
+    "Master/Artist/BGM/Game.md",
+    "Master/Artist/BGM/BookThink.md",
+    "Master/Artist/BGM/Book.md",
+    "Master/Artist/BGM/Sentence.md",
+    "Master/Artist/BGM/Music.md",
+    "Master/Artist/BGM/MovieThink.md",
+    "Master/Artist/BGM/GameThink.md",
+    "Master/Artist/Me/随笔.md",
+    "Master/Artist/Me/感想.md",
+    "Master/Artist/Me/WangTalk.md",
+    "Master/Artist/Me/to.md",
+    "制品仓库组.png",
+    "ai考核.png",
+    "灵畿工单位置.png",
+    "PWD/Archived"
+  ]
+}
